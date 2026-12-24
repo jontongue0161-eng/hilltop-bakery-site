@@ -1,4 +1,4 @@
 # Opening hours
 
-Saturday: 9 until 2.
+Saturday: closed.
 Sunday: 10 until 1.
